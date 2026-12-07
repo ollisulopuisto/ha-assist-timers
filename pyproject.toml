@@ -15,7 +15,7 @@ dev = [
     "pytest-homeassistant-custom-component",
     # rest integration requirements (homeassistant/components/rest/manifest.json)
     "jsonpath-python==1.1.6",
-    "xmltodict==1.0.4",
+    "xmltodict==1.0.5",
     # assist_timer_ring sends ESPHome API commands; the version HA 2026.10 pins (production
     # 2026.9.4 has 46.2.0 with the same media_player_command signature)
     "aioesphomeapi==46.23.0",
