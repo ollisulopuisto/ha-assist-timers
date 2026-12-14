@@ -1225,7 +1225,7 @@ requires-dist = [
     { name = "pytest", marker = "extra == 'dev'", specifier = ">=8.0.0" },
     { name = "pytest-homeassistant-custom-component", marker = "extra == 'dev'" },
     { name = "pyyaml", specifier = ">=6.0.2" },
-    { name = "xmltodict", marker = "extra == 'dev'", specifier = "==1.0.5" },
+    { name = "xmltodict", marker = "extra == 'dev'", specifier = "==1.1.1" },
     { name = "yamllint", marker = "extra == 'dev'", specifier = ">=1.35.0" },
 ]
 provides-extras = ["dev"]
@@ -3287,11 +3287,11 @@ wheels = [
 
 [[package]]
 name = "xmltodict"
-version = "1.0.5"
+version = "1.1.1"
 source = { registry = "https://pypi.org/simple" }
-sdist = { url = "https://files.pythonhosted.org/packages/86/6a/57bc16c832df331a7dd87d2bbd27ef177237fe09a47e1c73824fd05e9095/xmltodict-1.0.5.tar.gz", hash = "sha256:e5f147e905b9566c4b13d7e2fac0c86bf5d53e052103861488c3f19c561ccd08", size = 29292, upload-time = "2026-12-02T07:16:41.304Z" }
+sdist = { url = "https://files.pythonhosted.org/packages/54/61/b6c2324063fb38759ba39902b4e534ed56aae81f19adc5a8c2cfe41dac86/xmltodict-1.1.1.tar.gz", hash = "sha256:3a039b00d42d599c1d558cfde30e53b803f3cb4328631b56cd2b154f86998445", size = 34043, upload-time = "2026-12-08T23:48:49.678Z" }
 wheels = [
-    { url = "https://files.pythonhosted.org/packages/c4/47/9b98185e95cc80345075498294ea77b65f7650521e71448b5c538b7810a7/xmltodict-1.0.5-py3-none-any.whl", hash = "sha256:d6d5bf02920d0ccb2ad94d5649fd93a4d2e121cb75cc2a03b5debd4091a80223", size = 13862, upload-time = "2026-12-02T07:16:39.933Z" },
+    { url = "https://files.pythonhosted.org/packages/47/9d/7ebe9cb05267a65a8217f724aea0e50071a084402e6e0f76f51434d94c2e/xmltodict-1.1.1-py3-none-any.whl", hash = "sha256:6bf5d7f787c3faa3d6925421162bc403bc8bc8294a915cbf710b23f3b7beed96", size = 14959, upload-time = "2026-12-08T23:48:48.533Z" },
 ]
 
 [[package]]
